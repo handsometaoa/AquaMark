@@ -1,8 +1,29 @@
-# AquaMark · 域名水印
+<div align="center">
 
-一个基于 [WXT](https://wxt.dev) 的浏览器扩展：**根据域名动态为网页铺上水印**，防止截图外泄、区分环境。支持自定义水印内容、颜色、深浅、密度、角度与字号，弹窗采用 Apple 风格的毛玻璃设计。
+  <img src="public/icon/128.png" alt="AquaMark 图标" width="112" />
 
-![icon](public/icon/128.png)
+  <h1>AquaMark · 域名水印</h1>
+
+  <p>按域名为网页自动添加水印，让生产与测试环境一眼可辨。</p>
+
+  <p>
+    <a href="https://github.com/handsometaoa/AquaMark/releases"><img src="https://img.shields.io/github/v/release/handsometaoa/AquaMark?label=release" alt="Latest release" /></a>
+    <img src="https://img.shields.io/badge/platform-Chrome%20%7C%20Edge-blue" alt="Chrome and Edge" />
+    <a href="https://wxt.dev"><img src="https://img.shields.io/badge/built%20with-WXT-4e8dff" alt="Built with WXT" /></a>
+  </p>
+
+  <p><strong>水印内容、颜色、深浅、密度、角度与字号均可自定义，修改后实时生效。</strong></p>
+
+  <p>
+    <a href="#功能">功能特性</a> ·
+    <a href="#界面预览">界面预览</a> ·
+    <a href="#使用场景">使用场景</a> ·
+    <a href="#安装">下载安装</a> ·
+    <a href="#开发">开发指南</a> ·
+    <a href="https://github.com/handsometaoa/AquaMark/issues">问题反馈</a>
+  </p>
+
+</div>
 
 ## 📷 界面预览
 
@@ -26,25 +47,13 @@
 
 ## 🎯 使用场景
 
-### 1. 机密 / 敏感数据打水印
-
-内部管理系统、CRM、财务后台、客服工单等页面铺上「内部资料 · 禁止外传」水印。页面被截图外传时，水印可**溯源定位泄露渠道**（不同人员可用不同水印文本，如「研发部-张三」），同时形成心理威慑，降低随手拍屏、截屏转发的概率。
-
-### 2. 生产 / 测试环境区分
+### 生产 / 测试环境区分
 
 给测试环境域名（如 `test.example.com`、`uat.example.com`）加一条醒目的红色「测试环境数据」水印，生产环境保持干净或不加。这样：
 
 - 测试/演示截图一眼可辨，避免被误当成生产数据传播
 - 防止把测试截图贴进生产事故单、客户沟通等正式场合
 - 测试同学验证环境时无需反复口头确认“这是哪个环境”
-
-### 3. 团队统一水印规范
-
-管理员配置好规则后「导出」JSON，发给团队「导入」，全组水印内容、颜色、深浅即刻统一，无需各自摸索配置。
-
-### 4. 演示 / 培训标注
-
-演示环境、培训材料页面加「仅供演示」水印，防止演示数据被截图另作他用。
 
 ## 📥 安装
 
